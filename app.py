@@ -41,7 +41,7 @@ def webhook_test():
     })
 
 
-# Prometheus  Metrics
+# Prometheus is Metrics
 @app.route('/metrics')
 def metrics():
     return Response(
