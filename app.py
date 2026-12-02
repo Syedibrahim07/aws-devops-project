@@ -3,7 +3,7 @@ from prometheus_client import Counter, generate_latest, CONTENT_TYPE_LATEST
 
 app = Flask(__name__)
 
-# Prometheus is Metrics
+# Prometheus  Metrics
 REQUEST_COUNT = Counter(
     'flask_http_requests_total',
     'Total number of HTTP requests'
