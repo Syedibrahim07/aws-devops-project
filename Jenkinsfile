@@ -1,6 +1,9 @@
-
 pipeline {
     agent any
+
+    triggers {
+        githubPush()
+    }
 
     environment {
         IMAGE_NAME = 'syedibrahim07/flask-devops-app'
